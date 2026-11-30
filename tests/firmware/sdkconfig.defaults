@@ -1,0 +1,12 @@
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=16384
+CONFIG_FREERTOS_SUPPORT_STATIC_ALLOCATION=y
+CONFIG_FREERTOS_HZ=100
+CONFIG_GRASP_ENABLE_ADVANCED_DIAGNOSTICS=y
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+# This fixture exercises deterministic wire I/O without initializing a network.
+# Certificate bundle and PSRAM are deliberately disabled to check fail-closed
+# trust selection and required-external-allocation behavior.
+# CONFIG_MBEDTLS_CERTIFICATE_BUNDLE is not set
+# CONFIG_SPIRAM is not set

@@ -1,0 +1,34 @@
+menu "AMQP TLS example"
+    config AMQP_EXAMPLE_HOST
+        string "Broker DNS hostname (must match certificate)"
+        default "broker.example.invalid"
+    config AMQP_EXAMPLE_PORT
+        int "Broker TLS port"
+        range 1 65535
+        default 5671
+    config AMQP_EXAMPLE_USERNAME
+        string "AMQP username"
+        default ""
+    config AMQP_EXAMPLE_PASSWORD
+        string "AMQP password (compiled into this demonstration firmware)"
+        default ""
+    config AMQP_EXAMPLE_VIRTUAL_HOST
+        string "AMQP virtual host"
+        default "/"
+    choice AMQP_EXAMPLE_CA_SOURCE
+        prompt "Broker CA trust source"
+        default AMQP_EXAMPLE_CA_BUNDLE
+        config AMQP_EXAMPLE_CA_BUNDLE
+            bool "ESP-IDF public CA certificate bundle"
+            select MBEDTLS_CERTIFICATE_BUNDLE
+        config AMQP_EXAMPLE_CUSTOM_CA
+            bool "Private CA certificate embedded from main/trusted_ca.pem"
+    endchoice
+    config AMQP_EXAMPLE_SNTP_SERVER
+        string "SNTP server used if the system clock has not been set"
+        default "pool.ntp.org"
+    config AMQP_EXAMPLE_POLL_SECONDS
+        int "Seconds to demonstrate idle heartbeat polling"
+        range 1 60
+        default 6
+endmenu

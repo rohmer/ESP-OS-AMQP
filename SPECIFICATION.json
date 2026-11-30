@@ -1,0 +1,27 @@
+{
+  "name": "ESP-OS AMQP",
+  "implementation": "Original ESP-OS C++20 client and codec implementation",
+  "protocol": "AMQP 0-9-1",
+  "references": [
+    {
+      "title": "AMQP 0-9-1 specification",
+      "url": "https://www.rabbitmq.com/resources/specs/amqp0-9-1.pdf",
+      "sha256": "db668d9510071e68ea3a0ac25904d081e0a8211d64c023a7e1145cca3cc3e431"
+    },
+    {
+      "title": "RabbitMQ extended AMQP 0-9-1 method schema",
+      "url": "https://www.rabbitmq.com/resources/specs/amqp0-9-1.extended.xml",
+      "sha256": "3d25097e4f9031b1a2898afa44188874d89ab84d0c1718729bec920cc149fc5f"
+    },
+    {
+      "title": "AMQP 0-9-1 errata and field types",
+      "url": "https://www.rabbitmq.com/amqp-0-9-1-errata"
+    },
+    {
+      "title": "RabbitMQ publisher confirms and consumer acknowledgements",
+      "url": "https://www.rabbitmq.com/docs/confirms"
+    }
+  ],
+  "license": "MIT; see LICENSE.md",
+  "memory": "Grasp for library-owned dynamic storage; transport-provider resources use their provider's release APIs"
+}

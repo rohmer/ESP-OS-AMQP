@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(AmqpExample LANGUAGES CXX)
+add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/../../../components/amqp" amqp)
+add_executable(amqp_example main.cpp)
+target_link_libraries(amqp_example PRIVATE amqp::amqp)
